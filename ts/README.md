@@ -7,9 +7,11 @@ Uses :
 
 ## Installation
 
-> npm i
+You need [Node.js](https://nodejs.org/) 24 or above and [pnpm](https://pnpm.io/installation).
+
+> pnpm install
 
 
 ## Running tests
 
-> npm test
+> pnpm test

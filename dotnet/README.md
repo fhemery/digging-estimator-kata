@@ -1,4 +1,4 @@
-# Starter seed: Dotnet 6 - XUnit - Moq
+# Starter seed: Dotnet 10 - XUnit - Moq
 
 Uses: 
 * __XUnit__ as the unit test framework
@@ -6,7 +6,7 @@ Uses:
 
 ## Installing
 
-This starter uses dotnet 6. If you have not installed it, you can get it from [Dotnet download page](https://dotnet.microsoft.com/en-us/download)
+This starter uses dotnet 10. If you have not installed it, you can get it from [Dotnet download page](https://dotnet.microsoft.com/en-us/download)
 
 ## Running tests
 

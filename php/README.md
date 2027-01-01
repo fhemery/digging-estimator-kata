@@ -1,7 +1,7 @@
 # PHP - PHP Unit
 
 This uses :
-* __PHP 8__ as interpreter
+* __PHP 8.4__ or above as interpreter
 * __PHPUnit__ for tests
 * __Composer__ for package management
 

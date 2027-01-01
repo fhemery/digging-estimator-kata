@@ -24,4 +24,10 @@ At first launch, one test should pass, the other should fail
 
 ## Launch mutation testing
 
-> mutatest -s src
+> cosmic-ray init cosmic-ray.toml mutation.sqlite
+>
+> cosmic-ray exec cosmic-ray.toml mutation.sqlite
+>
+> cr-report mutation.sqlite
+
+You need green tests to perform the mutation testing. Delete `mutation.sqlite` before starting a new session.
